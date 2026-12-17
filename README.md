@@ -1,4 +1,4 @@
-# Busra Buse | Personal Portfolio Website
+#  Buse | Personal Portfolio Website
 
 Welcome to my personal portfolio! 👋
 
