@@ -146,14 +146,6 @@ My future goals include:
 - Sharing technical notes and articles.
 - Improving the portfolio design and user experience.
 - Adding new projects and certificates as I progress.
-
-## Contact
-
-Feel free to reach out if you would like to connect, discuss technology, or explore collaboration opportunities.
-
-- **LinkedIn:** [LinkedIn Profile](https://linkedin.com/in/busrabuseecodes)
-- **GitHub:** [GitHub Profile](https://github.com/busecybersecurity)
-
 ---
 
 Thank you for visiting my portfolio! 🚀
